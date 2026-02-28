@@ -1,0 +1,26 @@
+name: allopass
+
+description: ALLOPASS - application fintech mobile Flutter pour pass internet et crédit d'appel.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # Décommentez pour l'intégration réelle:
+  # supabase_flutter: ^2.5.6
+  # dio: ^5.6.0
+  # intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.2
+
+flutter:
+  uses-material-design: true
